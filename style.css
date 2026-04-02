@@ -1,0 +1,61 @@
+body{
+  font-family:'Segoe UI',sans-serif;
+  background:linear-gradient(135deg,#8e2de2,#4a00e0);
+  margin:0;
+  padding:20px;
+}
+
+h1{
+  text-align:center;
+  color:white;
+}
+
+.controls{
+  text-align:center;
+  margin-bottom:20px;
+}
+
+input,select{
+  padding:10px;
+  margin:5px;
+  border:none;
+  border-radius:10px;
+}
+
+#songs{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:20px;
+}
+
+.card{
+  background:white;
+  border-radius:15px;
+  padding:15px;
+  text-align:center;
+  transition:0.3s;
+  cursor:pointer;
+  box-shadow:0 5px 20px rgba(0,0,0,0.2);
+}
+
+.card:hover{
+  transform:scale(1.08);
+  background:#fff3e0;
+  box-shadow:0 10px 25px rgba(255,87,34,0.6);
+}
+
+.badge{
+  background:#ff5722;
+  color:white;
+  padding:5px 10px;
+  border-radius:10px;
+}
+
+.now-playing{
+  margin-top:25px;
+  text-align:center;
+  font-size:18px;
+  background:white;
+  padding:12px;
+  border-radius:10px;
+}

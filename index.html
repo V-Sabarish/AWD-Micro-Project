@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Tamil Music Player</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>🎧 Music Player</h1>
+
+<div class="controls">
+  <input type="text" id="search" placeholder="🔍 Search song...">
+
+  <select id="artistFilter">
+    <option value="">All Artists</option>
+  </select>
+
+  <select id="genreFilter">
+    <option value="">All Genres</option>
+  </select>
+</div>
+
+<div id="songs"></div>
+
+<div class="now-playing">
+  ▶️ Now Playing: <span id="nowPlaying">None</span>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
